@@ -1,0 +1,19 @@
+# PDF Change Analyzer - Requirements
+# Core dependencies for PDF processing and analysis
+
+# PDF Processing
+PyPDF2>=3.0.0
+pdfplumber>=0.9.0
+
+# Excel Generation
+openpyxl>=3.1.0
+
+# Data Processing
+pandas>=1.5.0
+
+# Date/Time Utilities  
+python-dateutil>=2.8.0
+
+# Optional: For enhanced text processing
+# nltk>=3.8.0
+# textdistance>=4.5.0
